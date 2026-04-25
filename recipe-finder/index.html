@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Recipe Finder Web Application"
+    >
+
+    <title>Recipe Finder</title>
+
+    
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/responsive.css"
+    >
+
+</head>
+
+<body>
+
+    
+
+    <header class="header">
+
+        <div class="header-content">
+
+            <h1 class="logo">
+                Recipe Finder
+            </h1>
+
+            <p class="header-text">
+                Odkryj pyszne przepisy z całego świata
+            </p>
+
+        </div>
+
+    </header>
+
+    
+
+    <nav class="navbar">
+
+        <ul class="nav-list">
+
+            <li>
+                <a href="index.html">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="favorites.html">
+                    Ulubione przepisy
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">
+                    Kontakt
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    
+
+    <main>
+
+        
+
+        <section class="hero">
+
+            <h2>
+                Znajdź swój ulubiony przepis
+            </h2>
+
+            <p>
+                Szukaj posiłków błyskawicznie, korzystając z naszej bazy przepisów
+            </p>
+
+        </section>
+
+        
+
+        <section class="search-section">
+
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search recipes..."
+                    aria-label="Search recipes"
+                >
+
+                <button id="search-button">
+
+                    Szukaj
+
+                </button>
+
+            </div>
+
+            
+
+            <div class="controls-container">
+
+                <button id="random-button">
+
+                    Losowy przepis
+
+                </button>
+
+                <div class="theme-container">
+
+                    <label for="theme-toggle">
+
+                        Dark Mode
+
+                    </label>
+
+                    <input
+                        type="checkbox"
+                        id="theme-toggle"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <section class="recipes-section">
+
+            <h2>
+                Przepisy
+            </h2>
+
+            
+
+            <div
+    id="loading"
+    class="loading hidden"
+>
+
+    <div class="spinner"></div>
+
+    <p>
+
+        Loading...
+
+    </p>
+
+</div>
+
+            
+
+            <div
+                class="recipe-grid"
+                id="recipe-grid"
+            >
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <div
+        class="modal hidden"
+        id="recipe-modal"
+    >
+
+        <div class="modal-content">
+
+            <button
+                class="close-button"
+                id="close-modal"
+            >
+
+                X
+
+            </button>
+
+            <div id="modal-body">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div
+        class="toast hidden"
+        id="toast"
+    >
+
+    </div>
+
+
+    <footer>
+
+        <p>
+            Recipe Finder Project 2026
+        </p>
+
+    </footer>
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/api.js"></script>
+
+    <script src="js/ui.js"></script>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
